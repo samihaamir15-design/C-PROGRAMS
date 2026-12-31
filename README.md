@@ -1,4 +1,4 @@
-# C-PROGRAMS 
+# C++-PROGRAMS 
 ## C++ Practice Programs
 
 A collection of C++ practice programs created while learning and improving programming skills. This repository contains beginner-friendly exercises focused on understanding programming fundamentals, developing logical thinking, and building problem-solving abilities.
